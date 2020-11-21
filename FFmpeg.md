@@ -106,7 +106,7 @@ Write buffer of C# to WASM in-memory File so that FFmpeg can interact
 
 <a name="ffmpeg=revoke"></a>
 ###  FS<T>(string method, params object[] args):Task<T>
-slow method to do Custom Emscriptem File Operation (Use ReadFile, WriteFile Instead)
+slow method to do Custom Emscripten File System Operation (Use faster ReadFile, WriteFile Instead)
 **Arguments:**
 
 - `method`: method Name to call eg : readFile,unlinkFile
