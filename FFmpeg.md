@@ -120,3 +120,16 @@ slow method to do Custom Emscripten File System Operation (Use faster ReadFile, 
       ff.FS("unlinkFile", "vid.mp4");
 ```
 
+
+<a name="ffmpeg=exit"></a>
+###  Exit():void
+Exit out or terminate any ffmpeg running task
+**Arguments:**
+
+
+**Examples:**
+
+```cs
+      ff.Exit();
+```
+
